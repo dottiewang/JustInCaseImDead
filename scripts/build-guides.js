@@ -103,6 +103,7 @@ const page = (title, desc, url, inner) => `<!DOCTYPE html>
 <main id="main">
 ${inner}
 </main>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "99e69d81d5bb4d9db06e037b347be852"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 `;
