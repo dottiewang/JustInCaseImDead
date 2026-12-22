@@ -95,6 +95,9 @@ const page = (title, desc, url, inner) => `<!DOCTYPE html>
 <title>${attr(title)} · Just In Case</title>
 <meta name="description" content="${attr(desc)}">
 <link rel="canonical" href="${url}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>${CSS}</style>
 </head>
 <body>
