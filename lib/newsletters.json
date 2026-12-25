@@ -114,6 +114,9 @@
       },
       {
         "tip": "POD is for cash accounts. The same idea for investments, and in many states a home or car, is called transfer-on-death (TOD). Rules vary by state, so it's worth checking what yours allows."
+      },
+      {
+        "tip": "Some people keep a separate POD savings account for funeral and final expenses, so a trusted person can reach cash quickly. See <a href=\"https://www.justincaseimdead.com/guides/a-pod-bank-account-for-funeral-and-final-expenses\" style=\"color:#2F4A3A;text-decoration:underline\">A POD bank account for funeral and final expenses</a>."
       }
     ],
     "n": 3,
@@ -396,6 +399,9 @@
       },
       {
         "tip": "Write down which accounts have a POD beneficiary, and who it is, so your family knows to ask."
+      },
+      {
+        "p": "If the goal is cash for funeral and final expenses, see <a href=\"https://www.justincaseimdead.com/guides/a-pod-bank-account-for-funeral-and-final-expenses\" style=\"color:#2F4A3A;text-decoration:underline\">A POD bank account for funeral and final expenses</a>."
       }
     ],
     "starter": true
@@ -611,6 +617,9 @@
       },
       {
         "tip": "Rules vary by state, especially for homes and cars. A living trust is another way to keep many assets out of probate."
+      },
+      {
+        "p": "A bank account with a POD beneficiary can also hold cash for funeral and final expenses. See <a href=\"https://www.justincaseimdead.com/guides/a-pod-bank-account-for-funeral-and-final-expenses\" style=\"color:#2F4A3A;text-decoration:underline\">A POD bank account for funeral and final expenses</a>."
       }
     ],
     "starter": true
@@ -679,6 +688,9 @@
       },
       {
         "tip": "Funeral homes must give you an itemized price list, under a federal rule. Asking for it before agreeing to anything lets families see the cost of each item and drop what they don't want."
+      },
+      {
+        "p": "Some people set money aside ahead of time in a savings account with a POD beneficiary, so a trusted person can pay those first bills without waiting for probate. See <a href=\"https://www.justincaseimdead.com/guides/a-pod-bank-account-for-funeral-and-final-expenses\" style=\"color:#2F4A3A;text-decoration:underline\">A POD bank account for funeral and final expenses</a>."
       },
       {
         "current": [
@@ -1061,6 +1073,9 @@
             "Managed by the successor trustee"
           ]
         ]
+      },
+      {
+        "p": "A POD account set aside for funeral and final expenses is one way families keep some cash reachable in those first days. See <a href=\"https://www.justincaseimdead.com/guides/a-pod-bank-account-for-funeral-and-final-expenses\" style=\"color:#2F4A3A;text-decoration:underline\">A POD bank account for funeral and final expenses</a>."
       },
       {
         "h": "What \"frozen\" usually means"
@@ -3093,7 +3108,7 @@
       },
       {
         "list": [
-          "A payable-on-death bank account set aside for funeral costs. The named person gets the money directly, without waiting for probate.",
+          "A payable-on-death bank account set aside for funeral costs. The named person gets the money directly, without waiting for probate. See <a href=\"https://www.justincaseimdead.com/guides/a-pod-bank-account-for-funeral-and-final-expenses\" style=\"color:#2F4A3A;text-decoration:underline\">A POD bank account for funeral and final expenses</a>.",
           "Life insurance with a named beneficiary",
           "Writing down wishes without paying anything yet"
         ]
@@ -3142,7 +3157,7 @@
           ],
           [
             "Payable-on-death accounts",
-            "Paid directly to the named beneficiary with a death certificate"
+            "Paid directly to the named beneficiary with a death certificate. Some people set one aside ahead of time for funeral costs. See <a href=\"https://www.justincaseimdead.com/guides/a-pod-bank-account-for-funeral-and-final-expenses\" style=\"color:#2F4A3A;text-decoration:underline\">A POD bank account for funeral and final expenses</a>."
           ],
           [
             "A prepaid funeral plan",
@@ -3700,6 +3715,97 @@
       }
     ],
     "n": 104,
+    "nlBatch": 6
+  },
+  {
+    "s": "Skip probate",
+    "t": "A POD bank account for funeral and final expenses",
+    "pre": "Cash a trusted person can reach without waiting for probate.",
+    "asOf": true,
+    "b": [
+      {
+        "p": "Funeral homes and other immediate bills often need paying in the first days after a death. A bank account in one person's name, with no beneficiary, is often frozen until an executor is confirmed. That can take weeks. A payable-on-death (POD) account is a simple way to keep some cash ready for that gap."
+      },
+      {
+        "h": "The idea"
+      },
+      {
+        "p": "Many people open a separate savings account, often a high-yield savings account, and name a trusted family member as the POD beneficiary. While you're alive, the money stays yours. You can add to it, spend it, or change the beneficiary. After you die, the named person can usually claim it with a certified death certificate and ID, without waiting for <a href=\"https://www.justincaseimdead.com/guides/probate-basics-what-it-is-and-when-its-needed\" style=\"color:#2F4A3A;text-decoration:underline\">probate</a>."
+      },
+      {
+        "p": "How much to set aside depends on the option you want and on local prices. Direct cremation is usually far less than a funeral with a viewing. According to the National Funeral Directors Association, the national median cost of a funeral with a viewing and burial was $8,300 in 2023, and $6,280 for a funeral with cremation, not counting cemetery costs. A look at <a href=\"https://www.justincaseimdead.com/guides/what-a-funeral-really-costs-and-where-the-money-goes\" style=\"color:#2F4A3A;text-decoration:underline\">what a funeral really costs</a> and two or three local price lists can help you pick a number."
+      },
+      {
+        "h": "How a POD account works"
+      },
+      {
+        "steps": [
+          "Open a savings account, or use one you already have. Adding a POD beneficiary is free at most US banks and credit unions.",
+          "Name the person you trust as the POD beneficiary. If the bank allows it, name a backup, called a contingent beneficiary, as well.",
+          "While you're alive, you keep full control. The beneficiary cannot withdraw the money.",
+          "After you die, they take a certified death certificate and their ID to the bank. The bank pays them directly."
+        ]
+      },
+      {
+        "p": "The step-by-step for the form itself is in <a href=\"https://www.justincaseimdead.com/guides/how-to-add-a-pod-beneficiary-to-a-bank-account\" style=\"color:#2F4A3A;text-decoration:underline\">How to add a POD beneficiary to a bank account</a>. For the basics of what POD means, see <a href=\"https://www.justincaseimdead.com/guides/payable-on-death-pod-what-it-means\" style=\"color:#2F4A3A;text-decoration:underline\">Payable-on-death (POD): what it means</a>."
+      },
+      {
+        "h": "Why people keep this cash in its own account"
+      },
+      {
+        "list": [
+          "The money can earn interest while it sits.",
+          "It stays under your control during your life.",
+          "It can be used at any funeral home, cemetery or cremation provider your family chooses.",
+          "The named person can usually get it quickly, which helps when bills arrive before the estate is opened."
+        ]
+      },
+      {
+        "tip": "A joint account is different. The other owner can usually use the money while you're alive. POD keeps the account in your name until death. See <a href=\"https://www.justincaseimdead.com/guides/freezing-vs-closing-bank-accounts\" style=\"color:#2F4A3A;text-decoration:underline\">Freezing vs. closing bank accounts</a> for how each setup usually works later."
+      },
+      {
+        "h": "Things to know"
+      },
+      {
+        "list": [
+          "<strong>Choose someone you trust.</strong> After you die, the money belongs to the named beneficiary. They are not legally required to spend it on your funeral. Tell them what the money is for.",
+          "<strong>Medicaid and long-term care.</strong> A regular POD savings account is generally a countable asset for Medicaid eligibility. Anyone planning for Medicaid should speak with an elder law attorney where they live.",
+          "<strong>The form usually wins over a will.</strong> A POD beneficiary overrides a will for that account. If the first person dies first and no backup is named, the money may go through the estate instead.",
+          "<strong>Debts.</strong> In some states, creditors may still have claims against POD funds. Rules vary. If debts are a concern, that's worth checking with a professional.",
+          "<strong>Write it down.</strong> A POD account only helps if your family knows it exists. Record the bank name, account type and beneficiary in the binder, and <a href=\"https://www.justincaseimdead.com/guides/tell-one-person-where-the-binder-is\" style=\"color:#2F4A3A;text-decoration:underline\">tell one person where the binder is</a>."
+        ]
+      },
+      {
+        "h": "Set one up today"
+      },
+      {
+        "steps": [
+          "Decide roughly how much you want ready for funeral and final expenses, based on the option you prefer and local prices.",
+          "Open a savings account, or pick an existing one you can leave mostly untouched.",
+          "Add a POD beneficiary, and a backup if the bank allows it.",
+          "Ask the bank for a confirmation that the beneficiary is on file.",
+          "Write the bank name, account type and beneficiary names in your binder.",
+          "Tell the person you named that the account exists and what it's for."
+        ]
+      },
+      {
+        "tip": "Families claiming the money later usually need <a href=\"https://www.justincaseimdead.com/guides/death-certificates-how-many-to-order-and-who-needs-one\" style=\"color:#2F4A3A;text-decoration:underline\">certified death certificates</a>. Ordering extras at the start is cheaper and faster than going back for more."
+      },
+      {
+        "current": [
+          {
+            "label": "Median funeral with burial (2023, excl. cemetery)",
+            "fig": "$8,300"
+          },
+          {
+            "label": "Median funeral with cremation (2023, excl. cemetery)",
+            "fig": "$6,280"
+          }
+        ],
+        "verified": "October 2026 against nfda.org"
+      }
+    ],
+    "n": 105,
     "nlBatch": 6
   }
 ]
